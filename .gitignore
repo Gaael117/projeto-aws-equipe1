@@ -1,0 +1,25 @@
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# AWS
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+credentials.csv
